@@ -14,6 +14,19 @@ wanye points out that the male fantasy being catered to in entertainment is enth
 
 However, they are saying something stronger underneath that. It’s not just that he lacks skill, they want to believe that anyone who is not wanted in that way is fundamentally defective. Less than, in a universal way.
 
+[Why Diane Picks the Ninth-Ranked Man on the Dance Floor](#dance)  
+[When Folding Laundry Too Well Becomes an Insult](#laundry)  
+[Could a Thousand People Agree on What Makes a Good Man?](#good)  
+[What Happens to Your Expectations When You Can Buy Everything?](#expectations)  
+[Who Counts as Great When the Whole Internet Is in the Room?](#greatness)  
+[What Porn and Video Games Let You Pretend](#fantasies)  
+[When Attention Becomes Your Full-Time Job](#attention)  
+[What If Entertainment Sent You Back Into the World?](#solution)
+
+***
+
+## Why Diane Picks the Ninth-Ranked Man on the Dance Floor {#dance}
+
 To notice this next layer, consider cooperative skills, such as partnered dance or 2 on 2 ball sports.
 
 You know how that works. Alice may be an excellent dancer, and so might Bob. However, Bob and Alice might have a horrible time dancing. Meanwhile, due to “chemistry”, Bob and Charlie, a horrible dancer, may have a wonderful time dancing together. This is more extreme at modal levels of skill.
@@ -26,6 +39,8 @@ Why would someone defend that view so strongly, so much so that *merely pointing
 
 People would like to believe that they are capable of correctly evaluating who is skilled and unskilled. And underneath it, who is IN and who is OUT. Who is worthy and who is unworthy. Who is Good and who is Bad. That there is some authority, who justly decides who deserves and who doesn’t deserve.
 
+## When Folding Laundry Too Well Becomes an Insult {#laundry}
+
 Whoever is more able to choose is the *selector*, the hand of evolution. So why is it, if a group is more apt to select for greatness, does it happen that so many “irresponsible pieces of shit” have no problem finding women who want to have their children in the West, where so many single, educated men have snorted lines of Marie Kondo and Alton Brown.
 
 You’ve probably heard someone complaining about a guy who has never done anything for himself, has all sorts of problems, is thought of as a parasite who is good for nothing. And he nonetheless manages a string of baby mommas. A young man might observe, “oh, *that’s* how you succeed.”
@@ -36,11 +51,15 @@ A man who can cook, clean, and conspire better is an insult to some women- espec
 
 To avoid the insult, a man has to take a lot of effort to do the historically feminine work, to show her that actually, folding laundry IS very hard. So every time she does it, she deserves a gold star, and she, like the teacher, decides when he gets his gold stars. The blocking and props fail to do their job if he does chores with *less* effort.
 
+## Could a Thousand People Agree on What Makes a Good Man? {#good}
+
 Now (unlike before), this IN and OUT, who is deserving and undeserving, is universal and abstract.
 
 Look at the history of the word moral, or ethical, and notice they are often mundane things. Habit. Territory. Custom. Manners, what people were used to doing based on where they were. Now they have a new meaning, *a more abstract* meaning. A meaning that is connected to fewer things, so that it is free to be assigned by the user of the words to a greater spread of things. Something you can’t point at.
 
 Where have all the good men gone? Why is it so hard to find someone real? Would you even know what a good man was- can you even agree with a thousand other people on what a good man is? Now, is that which leads to birth real or is it just a construct? Can you easily find a thousand people in your vicinity who will agree with you on that? You might think so. Give it a shot. Try and get definitions out of people.
+
+## What Happens to Your Expectations When You Can Buy Everything? {#expectations}
 
 People become a little bit more reasonable when money is directly on the line. In the beforetimes, people were most reasonable when it came to their living. You could say it was in anything to do with how you got your air, water, food, shelter, & territory for your family, the same as any other animal. The environment acted as a point of agreement. A reference. An underlying base of expectations that everyone had.
 
@@ -55,6 +74,8 @@ All these expectations depend on almost never getting the original thing.
 We can tolerate unrealistic expectations when we have plenty. Society can remain unempirical longer than you can live, due to the abundance of energy. In scarcity, you learn or someone who is a part of you dies. In abundance, with plenty of simulated substitutes…you do not have to learn. The floor has been lowered. It is now underground.
 
 Who needs to know how to get honey from a hive on a tree, if they want honey now? All I have to learn is how to do what I’m told and use a credit card.
+
+## Who Counts as Great When the Whole Internet Is in the Room? {#greatness}
 
 So let’s get back to our subject, with scale in mind. The expectations have been anchored in broadcasts. Not *fitness to live*.
 
@@ -72,6 +93,8 @@ In *Twilight*, Bella’s main point of attractiveness is that her blood smells g
 
 Now we not only refer to everyone on the internet, but the refinement of the ideal that does not have to face the world of flesh and bone, thanks to our abundant energy. We can stay in our heads, and imagine a man, woman, and city so ideal, that no man, woman, or neighborhood compares. This was spread to us long ago by the monotheistic religions, but now it can truly flourish. Since there are fewer immediately noticeable consequences when we sacrifice flesh and bone to the ideal. In fact, *it feels comfortable and responsible* to commit lineage-suicide.
 
+## What Porn and Video Games Let You Pretend {#fantasies}
+
 There is the other digital consumption that pairs with porn: video games. Where porn offers the man a fantasy of an enthusiastic woman, video games offer the man a fantasy of a world that is moved by his will. A woman might ask why a man can’t just do things. For that, we can look at laws. However, she might still press that plenty of people break laws, and that there are legal things worth doing. For that, we return to the structure of society itself.
 
 Society no longer rewards the changing of the physical world, the physical world is changed only *to mimic the ideal,* as surely as you can say, “Vampire Facelift, Vampire Facial, Vampire Hair, O-Shot, P-Shot, and Vampire Breast lift.”
@@ -79,6 +102,8 @@ Society no longer rewards the changing of the physical world, the physical world
 There are all responses to a perception of *infinity*. *Infinite choice, infinite possibility*.
 
 Yet what appears infinite is empty, and the emptiness unsettles us like Wile E. Coyote looking for solid ground beneath his feet. He hangs for a moment there on sheer belief, as we hang on for decades out of sheer belief in the self.
+
+## When Attention Becomes Your Full-Time Job {#attention}
 
 You get up and go to “work” where you look at a glowing rectangle, talk to a computer, and make changes in bits that result in nothing you can immediately touch. Sure, there are still laborers and craftsmen, but in your world these are *beneath* you. What is *higher* is those who live in these symbols, where anything is possible, and *nothing ever happens* to *maintain the possibility*.
 
@@ -89,6 +114,8 @@ As your actions have so little physical feedback, you remain a spectator, never 
 Over time, people became consumers instead of a people (\*poplos: army). Our government told us what was a win, just as it tells us what money is. And now, as things degrade, we each rush to assert that *we are the ones that define what winning is.* Except our concept of winning is from *consuming entertainment.*
 
 For most of our history, winning was *survival*. It’s called “mere” now, but it is not. *It is a colossal accomplishment against the void.* Then we weave these ideas, these impossible concepts, out of incorporating more of the void, and it is this nothingness that we compare our fellows of flesh and blood to.
+
+## What If Entertainment Sent You Back Into the World? {#solution}
 
 The solution, if this energy abundance holds, is simple: we need to make entertainment & abstractions that *push the consumer back to meat & soil,* like a crutch designed to fall apart after six weeks, such as a singles-only Partiful instead of Tinder. How?
 
